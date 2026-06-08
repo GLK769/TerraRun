@@ -1,0 +1,22 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- PRESSED STATE (BRIGHT NEON) -->
+    <item android:state_pressed="true">
+        <shape>
+            <solid android:color="#3A3A3D"/>
+            <corners android:radius="14dp"/>
+            <stroke
+                android:width="2dp"
+                android:color="#00F5FF"/>
+        </shape>
+    </item>
+
+    <!-- DEFAULT -->
+    <item>
+        <shape>
+            <solid android:color="#2A2A2D"/>
+            <corners android:radius="14dp"/>
+        </shape>
+    </item>
+
+</selector>

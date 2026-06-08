@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "552735107640",
+    "project_id": "terrarun-8fde6",
+    "storage_bucket": "terrarun-8fde6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552735107640:android:17d1c9ba070be4e23514cd",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCT0WIQ5vnOJa12bNorDflI_omSsfomP6o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

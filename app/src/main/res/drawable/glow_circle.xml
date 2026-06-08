@@ -1,0 +1,16 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Rounded square -->
+    <corners
+        android:radius="32dp" />
+
+    <!-- Soft glow using RECTANGLE gradient (NOT radial) -->
+    <gradient
+        android:type="linear"
+        android:angle="270"
+        android:startColor="#9900FFC6"
+        android:centerColor="#5500FFC6"
+        android:endColor="#9900FFC6" />
+
+</shape>

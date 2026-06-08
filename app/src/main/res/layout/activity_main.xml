@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#1A1C22">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <FrameLayout
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_neon_square"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="15dp">
+        <ImageView
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_gravity="center"
+            android:src="@drawable/logo"
+            android:contentDescription="App Logo"
+            android:scaleType="fitCenter"/>
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TERRA RUN"
+            android:textColor="#63E6C6"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:shadowColor="#9963E6C6"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="12"
+            android:layout_gravity="center"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your fitness journey starts here"
+            android:textColor="#B0B0B0"
+            android:layout_gravity="center"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Full Name -->
+        <TextView
+            android:text="Full Name *"
+            android:textColor="#FFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"/>
+
+        <EditText
+            android:id="@+id/etName"
+            android:hint="Enter your name"
+            android:background="@drawable/bg_input"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:padding="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Age & Weight -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp">
+
+            <EditText
+                android:id="@+id/etAge"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:hint="Age *"
+                android:inputType="number"
+                android:background="@drawable/bg_input"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:padding="14dp"
+                android:layout_marginEnd="8dp"/>
+
+            <EditText
+                android:id="@+id/etWeight"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:hint="Weight (kg) *"
+                android:inputType="numberDecimal"
+                android:background="@drawable/bg_input"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#888888"
+                android:padding="14dp"/>
+        </LinearLayout>
+
+        <!-- Fitness Goal -->
+        <TextView
+            android:text="Fitness Goal *"
+            android:textColor="#FFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgFitness"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:text="Casual - Light exercise"
+                android:textColor="#FFFFFF"
+                android:buttonTint="#63E6C6"
+                android:paddingStart="6dp"
+                android:drawablePadding="6dp"/>
+            <RadioButton
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:text="Regular - 3-4 times a week"
+                android:textColor="#FFFFFF"
+                android:buttonTint="#63E6C6"
+                android:paddingStart="6dp"
+                android:drawablePadding="6dp"/>
+            <RadioButton
+                android:layout_width="match_parent"
+                android:layout_height="35dp"
+                android:text="Competitive - Intense training"
+                android:textColor="#FFFFFF"
+                android:buttonTint="#63E6C6"
+                android:paddingStart="6dp"
+                android:drawablePadding="6dp"/>
+        </RadioGroup>
+
+        <!-- Profile Picture -->
+        <TextView
+            android:text="Profile Picture (Optional)"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"/>
+
+        <TextView
+            android:id="@+id/btnUploadPhoto"
+            android:text="+ Click to upload"
+            android:gravity="center"
+            android:textColor="#888888"
+            android:background="@drawable/bg_dashed"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"/>
+
+        <!-- Address -->
+        <TextView
+            android:text="Address (Optional)"
+            android:textColor="#FFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="30dp"/>
+
+        <EditText
+            android:id="@+id/etAddress"
+            android:hint="Enter your address"
+            android:background="@drawable/bg_input"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:padding="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Permissions -->
+        <TextView
+            android:text="Permissions"
+            android:textColor="#FFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="  Location Access"
+            android:drawableStart="@drawable/location"
+            android:textColor="#FFFFFF"
+            android:thumbTint="#63E6C6"
+            android:trackTint="#2A2F3A"/>
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchMotion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="  Motion Access"
+            android:drawableStart="@drawable/bolt"
+            android:textColor="#FFFFFF"
+            android:thumbTint="#63E6C6"
+            android:trackTint="#2A2F3A"/>
+
+
+        <!-- Button -->
+        <Button
+            android:id="@+id/start_journey"
+            android:clickable="true"
+            android:enabled="true"
+            android:text="Start Your Journey"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:backgroundTint="#63E6C6"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"/>
+
+    </LinearLayout>
+</ScrollView>

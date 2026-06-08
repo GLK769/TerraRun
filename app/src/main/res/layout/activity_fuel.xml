@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/fuel"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#151718">
+
+
+
+    <include
+        android:id="@+id/upperNavInclude"
+        layout="@layout/upper_nav"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/upperNavInclude"
+        app:layout_constraintBottom_toTopOf="@id/bottomNavInclude"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                app:cardCornerRadius="20dp"
+                app:cardBackgroundColor="#1E1B16"
+                app:strokeColor="#FFC857"
+                app:cardElevation="6dp">
+
+                <LinearLayout
+                    android:id="@+id/test"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="16dp"
+                    android:gravity="center_vertical">
+
+                    <!-- Profile Image -->
+                    <ImageView
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@drawable/profile"
+                        app:tint="#FFD66B"
+                        android:scaleType="centerCrop"
+                        android:clipToOutline="true"/>
+
+                    <!-- Text Section -->
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="14dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="AI Diet Coach"
+                            android:textColor="#FFE08A"
+                            android:textSize="17sp"
+                            android:fontFamily="sans-serif-medium"/>
+
+                        <TextView
+                            android:id="@+id/AiAdvice"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:text="Your diet is looking good!"
+                            android:textColor="#C8B26A"
+                            android:textSize="13sp"
+                            android:alpha="0.9"/>
+                    </LinearLayout>
+
+                    <!-- Subtle Arrow -->
+                    <ImageView
+                        android:id="@+id/expand_advice"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:src="@drawable/exp"
+                        app:tint="#FFC857"/>
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <!-- DAILY INTAKE CARD -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                app:cardBackgroundColor="#1A140A"
+                app:strokeColor="#FFD66B"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="9dp">
+
+                    <!-- Header -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="DAILY INTAKE"
+                            android:textColor="#FFD66B"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+
+                        <View
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1"
+                            android:background="#33FFD66B" />
+                    </LinearLayout>
+
+                    <!-- METERS -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="14dp"
+                        android:orientation="horizontal"
+                        android:gravity="center">
+
+                        <!-- PROTEIN -->
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:padding="8dp">
+
+                            <ProgressBar
+                                android:id="@+id/proteinMeter"
+                                style="?android:attr/progressBarStyleHorizontal"
+                                android:layout_width="160dp"
+                                android:layout_height="100dp"
+                                android:layout_centerHorizontal="true"
+                                android:max="100"
+                                android:progress="0"
+                                android:progressDrawable="@drawable/circular_meter_b" />
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerInParent="true"
+                                android:orientation="vertical"
+                                android:gravity="center">
+
+                                <TextView
+                                    android:id="@+id/proteinValue"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="0g"
+                                    android:textColor="#FFD66B"
+                                    android:shadowColor="#FFD66B"
+                                    android:shadowRadius="25"
+                                    android:textSize="22sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="PROTEIN"
+                                    android:textColor="#FFD66B"
+                                    android:shadowColor="#FFD66B"
+                                    android:shadowRadius="20"
+                                    android:textSize="12sp"
+                                    android:textStyle="bold"/>
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/proteinGoal"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@id/proteinMeter"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="50dp"
+                                android:text="Goal: 0g"
+                                android:textColor="#E6C56A"
+                                android:textSize="15sp"
+                                android:alpha="0.9"/>
+
+                        </RelativeLayout>
+
+                        <View
+                            android:layout_width="1dp"
+                            android:layout_height="match_parent"
+                            android:background="#33FFD66B"/>
+
+                        <!-- CALORIES -->
+                        <RelativeLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:padding="8dp">
+
+                            <ProgressBar
+                                android:id="@+id/calorieMeter"
+                                style="?android:attr/progressBarStyleHorizontal"
+                                android:layout_width="160dp"
+                                android:layout_height="100dp"
+                                android:layout_centerHorizontal="true"
+                                android:max="100"
+                                android:progress="0"
+                                android:progressDrawable="@drawable/circular_meter_b" />
+
+                            <LinearLayout
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_centerInParent="true"
+                                android:orientation="vertical"
+                                android:gravity="center">
+
+                                <TextView
+                                    android:id="@+id/calorieValue"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="0c"
+                                    android:textColor="#FFD66B"
+                                    android:shadowColor="#FFD66B"
+                                    android:shadowRadius="25"
+                                    android:textSize="22sp"
+                                    android:textStyle="bold" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="CALORIES"
+                                    android:textColor="#FFD66B"
+                                    android:shadowColor="#FFD66B"
+                                    android:shadowRadius="20"
+                                    android:textSize="12sp"
+                                    android:textStyle="bold" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/calorieGoal"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@id/calorieMeter"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="50dp"
+                                android:text="Goal: 0kcal"
+                                android:textColor="#E6C56A"
+                                android:textSize="15sp"
+                                android:alpha="0.9"/>
+
+                        </RelativeLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginBottom="24dp">
+
+                <!-- Add Meal -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="wrap_content"
+                    android:layout_height="34dp"
+                    android:layout_marginEnd="10dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="6dp"
+                    app:strokeColor="#FFD66B"
+                    app:cardBackgroundColor="#1A140A">
+
+                    <TextView
+                        android:id="@+id/btn_add_meal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:paddingHorizontal="18dp"
+                        android:text="+ Add New Meal"
+                        android:textColor="#FFD66B"
+                        android:shadowColor="#FFD66B"
+                        android:shadowRadius="20"
+                        android:shadowDx="0"
+                        android:shadowDy="0"
+                        android:textStyle="bold"
+                        android:textSize="12sp"
+                        android:letterSpacing="0.04"/>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Reset -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="wrap_content"
+                    android:layout_height="34dp"
+                    android:layout_marginStart="10dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="6dp"
+                    app:strokeColor="#FFD66B"
+                    app:cardBackgroundColor="#1A140A">
+
+                    <TextView
+                        android:id="@+id/btn_reset_progress"
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:paddingHorizontal="18dp"
+                        android:text="= Reset Progress"
+                        android:textColor="#FFD66B"
+                        android:shadowColor="#FFD66B"
+                        android:shadowRadius="20"
+                        android:shadowDx="0"
+                        android:shadowDy="0"
+                        android:textStyle="bold"
+                        android:textSize="12sp"
+                        android:letterSpacing="0.04"/>
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RECENT MEALS"
+                android:textColor="#E6C56A"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvRecentMeals"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:padding="4dp"
+                android:background="#0D0A05"
+                tools:listitem="@layout/item_meal"/>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <include
+        android:id="@+id/bottomNavInclude"
+        layout="@layout/bottom_nav"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

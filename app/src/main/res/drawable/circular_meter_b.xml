@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@android:id/background">
+        <vector
+            android:width="320dp"
+            android:height="180dp"
+            android:viewportWidth="320"
+            android:viewportHeight="180">
+            <path
+                android:pathData="M40,150 A120,120 0 0,1 280,150"
+                android:strokeColor="#404651"
+                android:strokeWidth="12"
+                android:fillColor="@android:color/transparent"
+                android:strokeLineCap="butt"/>
+        </vector>
+    </item>
+
+    <item android:id="@android:id/progress">
+        <clip
+            android:clipOrientation="horizontal"
+            android:gravity="left">
+            <vector
+                android:width="320dp"
+                android:height="180dp"
+                android:viewportWidth="320"
+                android:viewportHeight="180">
+
+                <path
+                    android:pathData="M40,150 A120,120 0 0,1 280,150"
+                    android:strokeColor="#1100D9FF"
+                    android:strokeWidth="40"
+                    android:fillColor="@android:color/transparent" />
+                <path
+                    android:pathData="M40,150 A120,120 0 0,1 280,150"
+                    android:strokeColor="#3300E5FF"
+                    android:strokeWidth="30"
+                    android:fillColor="@android:color/transparent" />
+                <path
+                    android:pathData="M40,150 A120,120 0 0,1 280,150"
+                    android:strokeColor="#6600F0FF"
+                    android:strokeWidth="20"
+                    android:fillColor="@android:color/transparent" />
+                <path
+                    android:pathData="M40,150 A120,120 0 0,1 280,150"
+                    android:strokeColor="#00F5FF"
+                    android:strokeWidth="12"
+                    android:fillColor="@android:color/transparent" />
+            </vector>
+        </clip>
+    </item>
+</layer-list>
